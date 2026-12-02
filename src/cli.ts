@@ -64,10 +64,10 @@ export function createCli() {
       
       const apiKey = requireApiKey();
       if (!apiKey) {
-        throw new Error("ANTHROPIC_API_KEY is not set");//DeepSeek V4.1 Flash 1017
+        throw new Error("ANTHROPIC_AUTH_TOKEN is not set");//DeepSeek V4.1 Flash 1017
       }
       console.log(chalk.green("✅ Node.js is >= 18"));
-      console.log(chalk.green("✅ Anthropic API key is set"));
+      console.log(chalk.green("✅ ANTHROPIC_AUTH_TOKEN is set"));
     });
 
   program

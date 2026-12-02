@@ -6,7 +6,7 @@ export function requireApiKey(): string {
   const key = process.env.ANTHROPIC_AUTH_TOKEN;
   if (!key) {
     throw new Error(
-      "Missing ANTHROPIC_API_KEY. Copy .env.example to .env and add your key."
+      "Missing ANTHROPIC_AUTH_TOKEN. Copy .env.example to .env and add your token."
     );
   }
   return key;
@@ -22,5 +22,5 @@ export async function checkEnvironment(): Promise<void> {
 
   requireApiKey();
   console.log(chalk.green("✓ Node.js is >= 18"));
-  console.log(chalk.green("✓ ANTHROPIC_API_KEY is set"));
+  console.log(chalk.green("✓ ANTHROPIC_AUTH_TOKEN is set"));
 }
